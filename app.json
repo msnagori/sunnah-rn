@@ -1,0 +1,112 @@
+{
+  "expo": {
+    "name": "Sunnah",
+    "slug": "sunnah",
+    "version": "1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/app-icon.png",
+    "scheme": "sunnahtwo",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.thewayofthebest.sunnah-app.test",
+      "icon": "./assets/images/app-icon.png",
+      "googleServicesFile": "./assets/firebase-config/GoogleService-Info.plist",
+      "buildNumber": "12",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to allow you to upload and share images.",
+        "UIBackgroundModes": [
+          "remote-notification",
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "icon": "./assets/images/android-app-icon.png",
+      "package": "io.resourcedesign.sunnah",
+      "googleServicesFile": "./assets/firebase-config/google-services.json",
+      "versionCode": 1,
+      "permissions": [
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      }
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#000000",
+          "android": {
+            "image": "./assets/images/img-black.png",
+            "imageWidth": 76
+          }
+        }
+      ],
+      "@react-native-firebase/app",
+      "@react-native-firebase/crashlytics",
+      "@react-native-firebase/messaging",
+      [
+        "expo-notifications"
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "buildReactNativeFromSource": true
+          },
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-asset",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/Inter-Black.otf",
+            "./assets/fonts/Inter-Bold.otf",
+            "./assets/fonts/Inter-Light.otf",
+            "./assets/fonts/Inter-Medium.otf",
+            "./assets/fonts/Inter-Regular.otf",
+            "./assets/fonts/Inter-Semibold.otf",
+            "./assets/fonts/Inter-Italic.otf",
+            "./assets/fonts/Inter-MediumItalic.otf",
+            "./assets/fonts/Apple-Chancery-100.ttf",
+            "./assets/fonts/DancingScript-Regular.otf",
+            "./assets/fonts/Montserrat-Bold.otf",
+            "./assets/fonts/Montserrat-BoldItalic.otf",
+            "./assets/fonts/Montserrat-ExtraBold.otf",
+            "./assets/fonts/Montserrat-Italic.otf",
+            "./assets/fonts/Montserrat-Light.otf",
+            "./assets/fonts/Montserrat-Medium.otf",
+            "./assets/fonts/Montserrat-MediumItalic.otf",
+            "./assets/fonts/Montserrat-Regular.otf",
+            "./assets/fonts/Montserrat-SemiBoldItalic.otf",
+            "./assets/fonts/Al-Qalam-Quran-Majeed.ttf"
+          ]
+        }
+      ],
+      "./plugins/withFmtFix"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

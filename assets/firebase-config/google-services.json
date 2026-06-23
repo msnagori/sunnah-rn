@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "84044682399",
+    "firebase_url": "https://sunnah-points-app.firebaseio.com",
+    "project_id": "sunnah-points-app",
+    "storage_bucket": "sunnah-points-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84044682399:android:37721b1211fe5b3a793eaa",
+        "android_client_info": {
+          "package_name": "io.resourcedesign.sunnah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaiDfxfoPMZkbl5bSxQ9EHQHz26z_csKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
